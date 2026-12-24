@@ -1,0 +1,65 @@
+{
+  "month": "2026-11",
+  "snapshot_date": "2026-12-23",
+  "income": {"total": 8847},
+  "debt_service": {"total": 35},
+  "savings": {"apy": 4.00, "balance": 4016},
+  "mortgage": {
+    "rate": 3.75,
+    "principal": 110690,
+    "monthly_pi": 603,
+    "principal_portion": 256,
+    "interest_portion": 347,
+    "escrow": 540,
+    "home_value": 213625,
+    "purchase_price": 132500,
+    "original_loan": 130099,
+    "escrow_tax_monthly": 269,
+    "escrow_fha_monthly": 79,
+    "escrow_hazard_monthly": 192
+  },
+  "macro_context": {
+    "fed_funds": 3.88,
+    "treasury_1y": 4.64,
+    "treasury_10y": 4.93,
+    "mortgage_30y_market": 7.21,
+    "cpi_yoy": 3.7,
+    "h8_summary": "Fed range stayed at 3.75-4.00% through November; small banks paid down borrowings as deposits grew.",
+    "small_bank_credit": {
+      "regime": "fading",
+      "reserves_b": 486,
+      "delta_b": -6,
+      "updated": "2026-11-25",
+      "summary": "Cash down $6B as borrowings fell 2.5%; deposits up 0.3%.",
+      "detail": "Small domestically chartered banks held $486B in cash assets in November (seasonally adjusted), down $6B from October's $492B in the same release. Deposits rose about 0.3%, from $5,693B to $5,712B, while borrowings fell about 2.5%, from $306B to $299B. That reverses September and October, when the tier built cash by borrowing it. In November it used deposit growth and cash on hand to pay some of that borrowing back. By this project's rule (cash down, deposits not falling, borrowings not rising) that is fading, not stressed.\n\nFor the household, a bank whose deposits are growing while it retires wholesale debt has little reason to bid for more deposits. That is why the checking APY held at 4.00% while the 1-year Treasury climbed 28 basis points. The APY moves when deposits start leaving, and November's data shows the opposite."
+    },
+    "sloos_summary": "C&I unchanged, tighter for small firms · CRE tightening · demand weaker",
+    "qra_summary": "Q4: $618B borrowing · $850B TGA target"
+  },
+  "spending": {
+    "total": 7476,
+    "categories": [
+      {"name": "Groceries", "amount": 1717},
+      {"name": "Housing", "amount": 1347},
+      {"name": "Personal", "amount": 1233},
+      {"name": "Savings & Investments", "amount": 600},
+      {"name": "Transportation", "amount": 501},
+      {"name": "Dining", "amount": 494},
+      {"name": "Utilities", "amount": 488},
+      {"name": "Other", "amount": 307},
+      {"name": "Entertainment", "amount": 201},
+      {"name": "Insurance", "amount": 198},
+      {"name": "Subscriptions", "amount": 169},
+      {"name": "Childcare", "amount": 140},
+      {"name": "Healthcare", "amount": 81}
+    ]
+  },
+  "reads": {
+    "economy": "November ran a <strong>$1,371 surplus</strong>: $8,847 in income against $7,476 out, an 84.5% spending rate. October's read called for a deficit, and on the headline that was wrong. The reasons it was wrong matter more than the number.\n\nNormalize it: the second income ran about $939 above its typical $1,590 check on mileage reimbursement, and online resale brought in $652. Strip both and income is $7,256, a net of about <strong>-$220</strong>. That is where October's underlying month landed too (about $215 short), so the base has not moved.\n\nNon-mortgage debt service from checking fell to <strong>$35</strong> (0.4% of income) from $1,321, but that is a change in where the money came from, not a payoff. Another $497 went to a card from a separate cash account outside this ledger. Savings & Investments resumed at $600, a 6.8% savings rate. Over the rolling three months (September through November) net is <strong>+$1,915</strong>, and October's third paycheck is more than all of it.",
+    "savings": "Checking APY printed <strong>4.00%</strong>, flat for a third month, while the 1-year Treasury rose to 4.64% from 4.36%. The give-up widened to 64 basis points from 36, the largest in the dataset. Real yield is <strong>+0.3%</strong> (4.00% APY minus 3.7% CPI). That CPI figure is September's: no 12-month rate was published for October, because the year-ago data was never collected during the 2025 government shutdown.\n\nThe balance across shares ended at <strong>$4,016</strong>, up $230 from October's $3,786, and the improvement is better than it looks. October's balance included about $1,175 staged for the next mortgage payment. This time the December payment had already cleared by month-end, so all $4,016 is usable, against roughly $2,600 a month ago.",
+    "mortgage": "The balance fell $314 to <strong>$110,690</strong>: $256 of scheduled principal, and the rest a small extra principal payment. Interest was $347 of the $603 P&I. At the 7.21% market rate (weekly PMMS, last print of the month), the same balance would cost $665 a month in interest, a <strong>$318/month rate advantage</strong>, down from $322 in October. The spread to market is 3.46 points.\n\nExtra principal here earns 3.75%, less than the 4.00% checking pays and far less than any card charges. It is the lowest-return place to send a spare dollar.\n\nEquity is the big mover, and it is mostly a new estimate, not new money. The home value updates to $213,625 from the $204,700 carried in earlier months, which takes LTV to <strong>51.8%</strong> from 54.2% and equity to about $102,935. Of the $9,239 gain in equity, $8,925 is the estimate and $314 is principal.",
+    "spending": "<strong>Top categories:</strong> Groceries $1,717, Housing $1,347, Personal $1,233, Savings & Investments $600, Transportation $501.<br><br><strong>What moved vs October:</strong> Total spending fell $608 to $7,476, but Other alone fell $1,085 to $307 because card payments left checking. Everything else rose $477, and restarting investing ($600) and childcare ($140) more than explains it. Transportation fell $576 to $501 with no major car maintenance. Housing rose $368, mostly because October was net of the escrow refund. Groceries rose $136 to the highest of the last three months, with big-box online orders about $706 of the total. Personal held at $1,233, up $15, on clothing and online retail.<br><br><strong>Levers:</strong> (1) Groceries back to August's $1,200 is $517/month, now three months running above $1,500. (2) Personal back to September's $644 is $589/month. October's read asked for both and neither happened. Together they are $1,106/month, about five times the underlying shortfall.",
+    "macro_connection": "The Fed did not meet in November, so its range stayed at 3.75-4.00%. The movement came from the front of the curve and from bank funding, and it reached the household through four channels.<br><br><strong>Deposits:</strong> the 1-year Treasury rose 28 basis points to 4.64% as markets priced another hike, while small banks grew deposits (about 0.3%) and paid down borrowings (about 2.5%). A bank in that position does not need to pay up, so the APY stayed at 4.00% and the gap widened. <strong>Locked mortgage:</strong> the 10-year ended nearly flat at 4.93% and the 30-year market rate slipped to 7.21%, trimming the rate advantage to $318/month. <strong>Variable debt:</strong> prime held through November, so card rates did too. <strong>Credit supply:</strong> the Fed's loan officer survey showed standards tightening on commercial real estate and small-firm loans, and tighter card limits. That makes carried balances harder to refinance, not easier.",
+    "monthly_note": "November's $1,371 surplus rests on extra income and a card paid elsewhere. The second income ran about $939 above normal, online resale added $652, and the $497 card payment came from a cash account outside this ledger. Strip the two income items and the month is about $220 short. Charge the card to checking as well and it is about $717 short, against $600 invested. Put plainly, the household about breaks even before it invests. October's read forecast a deficit, which was wrong on the headline and right on the base.\n\nThe macro was quiet but not friendly. The 1-year Treasury rose to 4.64% while checking stayed at 4.00%, the widest gap in the dataset, because small banks are growing deposits without paying for them. The locked 3.75% mortgage still saves $318/month against a 7.21% market rate. The real gain is liquidity: $4,016 in the bank with the next mortgage payment already made, against about $2,600 usable a month ago.\n\n<strong>Forward read: December runs a deficit unless extra income repeats.</strong> Ordinary income is near $7,300, below what November spent, and December carries the holidays. The Fed raised its range to 4.00-4.25% in December, so any carried card balance now costs more. Two calls follow. Send spare cash to cards before extra mortgage principal, since the mortgage costs only 3.75%. And get groceries under $1,500, because that one line covers the underlying shortfall."
+  }
+}
